@@ -1,0 +1,14 @@
+{
+  "domain": "kasa_tpap",
+  "name": "Kasa TPAP Bridge",
+  "codeowners": [@achan-jpg],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/achan-jpg/kasa-tpap-bridge"
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/achan-jpg/kasa-tpap-bridge/issues"
+  "loggers": ["custom_components.kasa_tpap._kasa"],
+  "requirements": ["ecdsa>=0.19.1", "mashumaro>=3.20"],
+  "version": "0.1.0"
+}

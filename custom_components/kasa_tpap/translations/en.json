@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a Kasa switch",
+        "data": {
+          "host": "IP address",
+          "username": "TP-Link account email",
+          "password": "TP-Link password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "The login for {host} stopped. Check the log for the reason before retrying.",
+        "data": {
+          "username": "TP-Link account email",
+          "password": "TP-Link password"
+        }
+      },
+      "reconfigure": {
+        "title": "Change settings",
+        "description": "Settings for {host}",
+        "data": {
+          "host": "IP address",
+          "username": "TP-Link account email",
+          "password": "TP-Link password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Login rejected. Check the TP-Link email (case matters) and password, and that this account owns the switch. Repeated failures can lock the switch.",
+      "third_party_compat": "The switch rejected the AES login. Turn Third-Party Compatibility off in the Kasa app, power cycle the switch, then try again.",
+      "device_blocked": "The switch has locked out logins after failed attempts. Wait before trying again; see the log for details.",
+      "login_rejected": "The switch rejected the TPAP login. See the log before retrying, because attempts count toward a lockout.",
+      "cannot_connect": "Cannot connect. Check the IP address and see the log.",
+      "unsupported": "Unsupported device or protocol. This bridge handles plugs and wall switches; see the log."
+    },
+    "abort": {
+      "already_configured": "This switch is already configured",
+      "reauth_successful": "Signed in",
+      "reconfigure_successful": "Settings updated",
+      "wrong_device": "That address belongs to a different switch"
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "Login rejected. Check the TP-Link email (case matters) and password, and that this account owns the switch. Repeated failures can lock the switch."
+    },
+    "third_party_compat": {
+      "message": "The switch rejected the AES login. Turn Third-Party Compatibility off in the Kasa app, power cycle the switch, then try again."
+    },
+    "device_blocked": {
+      "message": "The switch has locked out logins after failed attempts. Wait before trying again; see the log for details."
+    },
+    "login_rejected": {
+      "message": "The switch rejected the TPAP login. See the log before retrying, because attempts count toward a lockout."
+    },
+    "cannot_connect": {
+      "message": "Cannot connect. Check the IP address and see the log."
+    },
+    "unsupported": {
+      "message": "Unsupported device or protocol. This bridge handles plugs and wall switches; see the log."
+    }
+  },
+  "entity": {
+    "switch": {
+      "led": {
+        "name": "Status LED"
+      }
+    }
+  }
+}
