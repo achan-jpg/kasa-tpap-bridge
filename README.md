@@ -27,7 +27,7 @@ This bridge is a custom repository, so you add it by link.
 2. If you copied `kasa_tpap` into `custom_components` by hand before, the Marketplace install
    replaces those files.
 3. Go to **Settings > Marketplace** and select **Add from link**.
-4. Enter `YOUR_USERNAME/kasa-tpap-bridge` and select **Add**. If asked for a type, choose
+4. Enter `achan-jpg/kasa-tpap-bridge` and select **Add**. If asked for a type, choose
    **Integration**.
 5. If prompted, connect GitHub: select **Continue**, open the link, enter the code and approve.
 6. Open **Kasa TPAP Bridge** from the list and install it.
